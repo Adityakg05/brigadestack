@@ -1581,6 +1581,7 @@ def _load_projection(path: Path) -> dict[str, dict] | None:
         return None
     return artifacts
 
+
 def diff(*, target: Path, fork_a: Path, fork_b: Path, json_output: bool = False) -> int:
     """Compare two fork projections: which artifacts land on a different status.
 
